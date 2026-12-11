@@ -1,6 +1,6 @@
 {
-  "version": "1.8.3",
+  "version": "1.8.4",
   "filename": "dds_to_ktx2_latest_setup.exe",
-  "download_url": "https://github.com/CHsle123/dds_to_ktx2/releases/download/v1.8.3/dds_to_ktx2_latest_setup.exe",
-  "release_notes": "CH/中文：\r\n- 新增支持FYCYC C919机模的MSFS 2024原生版涂装转换\r\n- 修复已知问题\r\nEN/English：\r\n- Added support for converting liveries for the FYCYC C919 aircraft model to the native MSFS 2024 format.\r\n- Fixed known issues."
+  "download_url": "https://github.com/CHsle123/dds_to_ktx2/releases/download/v1.8.4/dds_to_ktx2_latest_setup.exe",
+  "release_notes": "CH/中文：\r\n- 修复了FYCYC C919机型的错误模板文件\r\n- 修复已知问题\r\nEN/English：\r\n- Fixed an erroneous template file for the FYCYC C919 model.\r\n- Fixed known issues."
 }
